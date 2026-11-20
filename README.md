@@ -1,4 +1,4 @@
-# boothcsv
+# Obsidian
 
 > Amazonのアソシエイトとして、8796.jpは適格販売により収入を得ています。
 
@@ -66,8 +66,8 @@ JavaScriptでどうにかしてるので**別途サーバーなどは必要あ�
 
 ## どうやって使うの？
 
-* [ここ](https://github.com/8796n/boothcsv/archive/master.zip)からzipファイルをダウンロードして展開します。
-* boothcsv.html を Chrome から開きます。
+* [ここ](https://github.com/8796n/Obsidian/archive/master.zip)からzipファイルをダウンロードして展開します。
+* Obsidian.html を Chrome から開きます。
 * 左上のハンバーガー（≡）で設定サイドバーを開きます（初期は固定表示）。
 * 注文明細に画像を印刷したい場合は、サイドバーの「画像とカスタムラベル」内で「注文明細に画像を表示」にチェックを入れます。
 * 全ての注文に同じ画像を表示したい場合は、サイドバー内のグローバル画像ドロップゾーンに画像をドラッグ&ドロップするかクリックしてファイル選択します。
@@ -209,7 +209,7 @@ CSVファイルを読み込むと、自動的に以下の印刷用データが�
 ### バックアップ手順（JSON出力）
 
 * 「📥 データバックアップ」ボタンを押す
-* ダウンロードされた `boothcsv-backup-YYYYMMDD-HHMMSS.json` を安全な場所に保存
+* ダウンロードされた `Obsidian-backup-YYYYMMDD-HHMMSS.json` を安全な場所に保存
 
 ### リストア手順（上書き）
 
@@ -255,7 +255,7 @@ CSVファイルを読み込むと、自動的に以下の印刷用データが�
 
 開発やトラブルシューティング用にデバッグログ機能があります。
 
-* **有効化**: URLに `?debug=1` を付けてアクセス（例: `boothcsv.html?debug=1`）
+* **有効化**: URLに `?debug=1` を付けてアクセス（例: `Obsidian.html?debug=1`）
 * **無効化**: 通常通りアクセス（デバッグログは出力されません）
 
 デバッグモードでは、カスタムラベルの追加やQRコード処理などの詳細な動作がコンソールに出力されます。
@@ -273,22 +273,22 @@ CSVファイルを読み込むと、自動的に以下の印刷用データが�
 
 ## ローカルでの簡易サーバーの使い方
 
-このリポジトリには、ローカルで簡単にファイルを配信するためのスクリプトが含まれています。Chrome から `boothcsv.html` を開くときに便利なもので、同じフォルダ内のファイルをホストします。
+このリポジトリには、ローカルで簡単にファイルを配信するためのスクリプトが含まれています。Chrome から `Obsidian.html` を開くときに便利なもので、同じフォルダ内のファイルをホストします。
 
-### 🪟 Windows の場合 (`boothcsv.ps1`)
+### 🪟 Windows の場合 (`Obsidian.ps1`)
 
 #### 実行手順（Windows の PowerShell / pwsh）
 
-1. リポジトリのルート（`boothcsv.ps1` があるフォルダ）に移動します。
+1. リポジトリのルート（`Obsidian.ps1` があるフォルダ）に移動します。
 2. 必要に応じて実行ポリシーを設定します（下記参照）。
 3. スクリプトを実行します:
 
 ```powershell
 # 標準的な実行
-.\boothcsv.ps1
+.\Obsidian.ps1
 
 # ポートを指定する例（既定は 8796）
-.\boothcsv.ps1 -Port 8080
+.\Obsidian.ps1 -Port 8080
 ```
 
 起動すると既定のブラウザで `http://localhost:<ポート>/` を開きます（`-OpenBrowser $false` で自動起動を抑制できます）。
@@ -317,26 +317,26 @@ Set-ExecutionPolicy Restricted -Scope CurrentUser
 
 ### 🍎 macOS / 🐧 Linux の場合
 
-#### 方法1: シェルスクリプト使用 (`boothcsv.sh`)
+#### 方法1: シェルスクリプト使用 (`Obsidian.sh`)
 
-1. リポジトリのルート（`boothcsv.sh` があるフォルダ）に移動します。
+1. リポジトリのルート（`Obsidian.sh` があるフォルダ）に移動します。
 2. 初回のみ実行権限を付与します:
 
 ```bash
-chmod +x boothcsv.sh
+chmod +x Obsidian.sh
 ```
 
 1. スクリプトを実行します:
 
 ```bash
 # 標準的な実行
-./boothcsv.sh
+./Obsidian.sh
 
 # ポートを指定する例
-./boothcsv.sh -p 8080
+./Obsidian.sh -p 8080
 
 # ブラウザを自動起動しない場合
-./boothcsv.sh --no-browser
+./Obsidian.sh --no-browser
 ```
 
 #### 方法2: Pythonのhttp.server使用（推奨）
