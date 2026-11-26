@@ -1,4 +1,4 @@
-# Obsidian
+# WebAR_MMD
 
 > Amazonのアソシエイトとして、8796.jpは適格販売により収入を得ています。
 
